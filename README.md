@@ -3,9 +3,7 @@
 
 This script is created to detect handwritten numbers from a timesheet.
 
-Dataset is created from QMNIST. QMNIST contains of numbers from 0 to 9 but my timesheet has floating numbers. To overcome this problem, I created new arbitrary dataset using indivudial numbers from QMNIST dataset.
-
-A CRNN model is trained using this dataset and following results are achieved:
+My CRNN model achieved following results:
 
 We pick 4 points which define following rectangle marked with red.
 <img width="1321" height="949" alt="image" src="https://github.com/user-attachments/assets/60346f9c-548b-4d8d-809b-772e302e70ba" />
